@@ -1,5 +1,4 @@
 from datetime import datetime, timedelta, timezone
-import json
 from fastapi import (
     APIRouter,
     Depends,
@@ -15,11 +14,9 @@ from db.connection import get_db
 from db.models import (
     SessionResponse,
     SessionStatus,
-    UserResponse,
     UserStatus,
     Users,
     Sessions,
-    UserCreate,
     SessionCreate,
     VerificationEmailCreate,
 )
@@ -29,8 +26,6 @@ from db.utils import get_session_by_token, random_string, get_session_by_req
 from responses.auth_responses import (
     EMAIL_ALREADY_VERIFIED,
     INVALID_PASSWORD,
-    SESSION_EXPIRED,
-    SESSION_NOT_FOUND,
     USER_IS_PENDING,
     USER_IS_SUSPENDED,
     USER_NOT_FOUND,

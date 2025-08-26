@@ -1,4 +1,4 @@
-from fastapi import APIRouter, Depends, BackgroundTasks, HTTPException, Request
+from fastapi import APIRouter, Depends, HTTPException, Request
 from sqlalchemy import or_
 from db.models import (
     SessionStatus,
@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session as SQLSession
 from argon2 import PasswordHasher
 
 from db.utils import get_session_by_req
-from responses.auth_responses import SESSION_EXPIRED, SESSION_NOT_FOUND, USER_NOT_FOUND
+from responses.auth_responses import USER_NOT_FOUND
 
 
 router = APIRouter()

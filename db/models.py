@@ -5,14 +5,12 @@ from sqlalchemy import (
     Column,
     Integer,
     String,
-    Text,
     DateTime,
     Enum,
     ForeignKey,
     CHAR,
     VARCHAR,
     func,
-    text,
     JSON,
 )
 from sqlalchemy.orm import relationship
